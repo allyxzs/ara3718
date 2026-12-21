@@ -1,0 +1,10 @@
+name: ara3718
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Time Zones & World Clock Rhythm & Rest Estimator — estimates rhythm over time-zone days: active and rest totals, active share of the day and an effort score from your own hours (ARA 3718, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3718:
+    main: src/main.cr
