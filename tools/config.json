@@ -1,0 +1,33 @@
+{
+ "n": 3718,
+ "name": "Time Zones & World Clock Rhythm & Rest Estimator",
+ "function": "estimates rhythm over time-zone days: active and rest totals, active share of the day and an effort score from your own hours",
+ "palette": "#60a5fa",
+ "layout": "bench",
+ "port": 37180,
+ "defaults": [
+  9.0,
+  14.0,
+  8.0,
+  5.0
+ ],
+ "result": [
+  126.0,
+  112.0,
+  37.5,
+  59.0
+ ],
+ "inputs": [
+  "Active hours per day",
+  "Days",
+  "Rest hours per day",
+  "Intensity (1-10)"
+ ],
+ "outputs": [
+  "Active hours total",
+  "Rest hours total",
+  "Active share of day (%)",
+  "Effort score"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/><path d=\"M16 60 H104 M60 16 #60a5fa40 38 40 82 60 104 M60 16 #60a5fa80 38 80 82 60 104\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"5\"/></svg>"
+}
